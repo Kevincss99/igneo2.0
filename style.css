@@ -1,0 +1,81 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+body { background: #f9f9f9; color: #333; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: #5e779aa7; color: #fff; }
+header .logo { font-size: 1.5rem; font-weight: bold; display: flex; align-items: center; gap: 10px; }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+.hero { text-align: center; padding: 80px 20px; background: linear-gradient(135deg, hsl(180, 78%, 23%), #1c668e); color: #fff; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
+.hero p { font-size: 1.2rem; margin-bottom: 20px; }
+.btn { background: #ffc107; color: #333; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 5px; }
+.services { padding: 50px 20px; text-align: center; }
+.services h2 { margin-bottom: 30px; font-size: 2rem; }
+.service-cards { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.card { background: #ffffff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 250px; transition: transform 0.3s; }
+.card:hover { transform: translateY(-10px); }
+.card i { font-size: 2rem; color: #0d6efd; margin-bottom: 10px; }
+.contact { text-align: center; padding: 40px 20px; background: #f1f1f1; }
+.social-icons a { margin: 0 10px; font-size: 1.5rem; color: #0d6efd; transition: color 0.3s; }
+.social-icons a:hover { color: #6610f2; }
+.whatsapp-btn { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: #fff; font-size: 2rem; padding: 15px; border-radius: 50%; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s; }
+.whatsapp-btn:hover { transform: scale(1.1); }
+footer { text-align: center; padding: 15px; background: #0d6efd; color: #fff; }
+
+
+
+
+/* Zoom en título principal */
+.hero h1 {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.hero h1:hover {
+    transform: scale(1.2); /* Aumenta tamaño un 20% */
+}
+
+/* Zoom en botón Contáctanos */
+.hero .btn {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.hero .btn:hover {
+    transform: scale(1.15); /* Aumenta tamaño un 15% */
+}
+
+/* Zoom en título de sección Servicios */
+.services h2 {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.services h2:hover {
+    transform: scale(1.2); /* Aumenta tamaño un 20% */
+}
+
+
+
+/* Zoom en el logo Igneo */
+header .logo {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+header .logo:hover {
+    transform: scale(1.2); /* Aumenta tamaño un 20% */
+}
+
+/* Zoom en los enlaces del menú */
+nav ul li a {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    transform: scale(1.15); /* Aumenta tamaño un 15% */
+}
+
+

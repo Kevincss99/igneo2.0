@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igneo - Marketing Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo Igneo" style="height:50px;"> Igneo
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Impulsa tu negocio con Marketing Digital</h1>
+        <p>Soluciones creativas y efectivas para tu marca.</p>
+        <a href="#contacto" class="btn">Contáctanos</a>
+    </section>
+
+    <section id="servicios" class="services">
+        <h2>Nuestros Servicios</h2>
+        <div class="service-cards">
+            <button class="card" data-target="#publicidad">
+                <i class="fa-solid fa-bullhorn"></i>
+                <h3>Publicidad Online</h3>
+                <p>Campañas en redes sociales y Google Ads para aumentar tu visibilidad.</p>
+            </button>
+            <button class="card" data-target="#seo">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>SEO & Analytics</h3>
+                <p>Optimización para buscadores y análisis de métricas para tu negocio.</p>
+            </button>
+            <button class="card" data-target="#diseño">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>Diseño Creativo</h3>
+                <p>Diseños atractivos para captar la atención de tus clientes.</p>
+            </button>
+        </div>
+    </section>
+
+    <section id="publicidad" class="contact">
+        <h2>Publicidad Online</h2>
+        <p>Detalles sobre campañas y estrategias.</p>
+    </section>
+
+    <section id="seo" class="contact">
+        <h2>SEO & Analytics</h2>
+        <p>Detalles sobre optimización y análisis.</p>
+    </section>
+
+    <section id="diseño" class="contact">
+        <h2>Diseño Creativo</h2>
+        <p>Detalles sobre diseño y creatividad.</p>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Contáctanos</h2>
+        <p>Síguenos en redes sociales o escríbenos por WhatsApp.</p>
+        <div class="social-icons">
+            <a href="https://wa.me/+573122433603" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/tu_cuenta" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/tu_cuenta" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </section>
+
+    <a href="https://wa.me/+573122433603" target="_blank" class="whatsapp-btn"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <footer>
+        <p>&copy; 2025 Igneo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.card').forEach(button => {
+            button.addEventListener('click', () => {
+                const targetId = button.getAttribute('data-target');
+                document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
